@@ -58,3 +58,23 @@
         cursor:pointer;
     }
     button:hover{ background:#e91e63; }
+    @media (max-width:900px){
+        .product-grid{
+            grid-template-columns:repeat(2,1fr);
+        }
+    }
+    @media (max-width:600px){
+        .product-grid{
+            grid-template-columns:1fr;
+        }
+        .product img{ height:180px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Responsive Product Grid</h1>
+</div>
+<div class="container">
+    <div class="product-grid">
